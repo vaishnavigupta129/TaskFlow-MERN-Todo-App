@@ -94,6 +94,32 @@ TaskFlow-MERN-Todo-App/
     ├── src/
     └── index.html
 ```
+## AI Development Experience - Code0
+
+I used Code0 VS Code Extension during development for the following tasks:
+
+**1. Understanding Project Structure**
+Code0 helped me understand how frontend and backend are connected. I independently verified the flow by checking API routes and testing manually.
+
+**2. Component Development**
+Used Code0 to create the TaskCard and Dashboard components. I verified the UI myself and fixed styling issues.
+
+**3. API Creation**
+Used Code0 to draft the Auth and Task API routes. I tested each API on Postman and fixed validation errors myself.
+
+**4. Debugging**
+When JWT token was not verifying, Code0 helped me find the error in middleware. I verified the fix by logging in again.
+
+**5. Refactoring**
+Used Code0 to refactor repeated code in controllers. I tested all workflows after refactoring to ensure nothing broke.
+
+## Testing & Limitations
+- Tested signup, login, create task, update task, delete task and filter workflows.
+- Tested APIs on Postman for success and error cases.
+- Known limitation: Forgot password feature is not implemented yet. Email notifications are not included.
+
+## Architecture
+Frontend (React) -> Express API -> MongoDB. JWT is used for authentication. Each task is linked to a user, so users see only their own tasks.
 
 ## Author
 **Vaishnavi Gupta** - MCA, CSJM University Kanpur  
