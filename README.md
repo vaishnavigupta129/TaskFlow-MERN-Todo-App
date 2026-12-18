@@ -1,4 +1,5 @@
 # TaskFlow - MERN Todo App
+![TaskFlow Screenshot](screenshot.png)
 
 A full-stack Todo application built with MongoDB, Express, React and Node.js. Users can create, update, delete and track tasks with due dates and priority.
 
